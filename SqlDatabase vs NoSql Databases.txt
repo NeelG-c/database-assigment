@@ -1,0 +1,14 @@
+| Feature             | SQL Databases                                | NoSQL Databases                    |
+| ------------------- | -------------------------------------------- | ---------------------------------- |
+| **Full Form**       | Structured Query Language                    | Not Only SQL                       |
+| **Data Structure**  | Tables (rows & columns)                      | Key-value, document, graph, column |
+| **Schema**          | Fixed (predefined)                           | Dynamic / flexible                 |
+| **Examples**        | MySQL, Oracle Database, Microsoft SQL Server | MongoDB, Cassandra, Redis          |
+| **Scalability**     | Vertical scaling                             | Horizontal scaling                 |
+| **Query Language**  | Standard SQL                                 | No standard language               |
+| **Relationships**   | Supports joins                               | Limited or no joins                |
+| **ACID Properties** | Strong support                               | Limited / eventual consistency     |
+| **Best For**        | Structured data, banking systems             | Big data, real-time apps           |
+| **Flexibility**     | Less flexible                                | Highly flexible                    |
+| **Performance**     | Good for complex queries                     | Fast for large distributed data    |
+___________________________________________________________________________________________________________
